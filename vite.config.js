@@ -3,6 +3,12 @@ import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { ViteImageOptimizer } from 'vite-plugin-image-optimizer'
 
 export default defineConfig({
+  appType: 'mpa',
+  build: {
+    rolldownOptions: {
+      input: ['index.html', 'privacy/index.html']
+    }
+  },
   plugins: [
     svelte(),
     ViteImageOptimizer({
