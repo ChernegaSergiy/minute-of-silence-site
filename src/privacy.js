@@ -8,6 +8,7 @@ import { fromStore, get, writable } from 'svelte/store';
 
 const home = writable('/');
 const activeHome = fromStore(home);
+const languageNav = document.querySelector('.policy nav');
 function syncLanguage() {
   const language = location.hash === '#en' ? 'en' : 'uk';
   t.init(language);
@@ -15,6 +16,7 @@ function syncLanguage() {
   document.documentElement.lang = language;
   const translations = get(t);
   document.title = translations.footer.privacy + ' · ' + translations.hero.title;
+  languageNav?.setAttribute('aria-label', translations.download.language);
 }
 syncLanguage();
 window.addEventListener('hashchange', syncLanguage);
