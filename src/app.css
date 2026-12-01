@@ -43,6 +43,8 @@ main {
   overflow-wrap: anywhere;
 }
 .policy a { text-decoration: underline; }
+.policy a:hover,
+.policy a:focus-visible { text-decoration-style: wavy; }
 .community-section {
   background-image: url('/images/moment-of-honor-bg.jpg');
   background-size: cover;
