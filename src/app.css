@@ -32,6 +32,14 @@ a {
 main {
   flex: 1;
 }
+.policy {
+  width: min(100%, 76ch);
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 3rem);
+  line-height: 1.6;
+}
+.policy section { margin-block: 2rem; }
+.policy a { text-decoration: underline; }
 .community-section {
   background-image: url('/images/moment-of-honor-bg.jpg');
   background-size: cover;
