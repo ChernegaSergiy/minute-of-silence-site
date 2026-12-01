@@ -9,9 +9,9 @@ function createI18n() {
 
   return {
     subscribe,
-    init: () => {
+    init: (language) => {
       const urlParams = new URLSearchParams(window.location.search);
-      const lang = urlParams.get('lang') === 'uk' ? 'uk' : 'en';
+      const lang = (language ?? urlParams.get('lang')) === 'uk' ? 'uk' : 'en';
       set(translations[lang]);
     }
   };

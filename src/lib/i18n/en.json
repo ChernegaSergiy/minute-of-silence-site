@@ -132,6 +132,8 @@
     ]
   },
   "footer": {
+    "privacy": "Privacy Policy",
+    "privacyUrl": "/privacy/#en",
     "remembrance": "Created for daily remembrance."
   }
 }

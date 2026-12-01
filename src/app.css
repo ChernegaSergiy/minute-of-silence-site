@@ -32,6 +32,19 @@ a {
 main {
   flex: 1;
 }
+.policy section { max-width: 72ch; margin-block-start: 2rem; scroll-margin-top: 5rem; }
+.policy section#en:not(:target),
+.policy:has(#en:target) section#uk { display: none; }
+.policy section p { margin-block-start: 1rem; line-height: 1.65; }
+.policy section :is(h2, h3):not(.section__title) { margin-block-start: 2rem; line-height: 1.25; }
+.policy section .section__title {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.policy a { text-decoration: underline; }
+.policy a:hover,
+.policy a:focus-visible { text-decoration-style: wavy; }
 .community-section {
   background-image: url('/images/moment-of-honor-bg.jpg');
   background-size: cover;
