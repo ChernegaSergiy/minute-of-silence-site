@@ -4,7 +4,7 @@ import Footer from './lib/components/Footer.svelte';
 import { t } from './lib/i18n/index.js';
 import './app.css';
 
-import { fromStore, writable } from 'svelte/store';
+import { fromStore, get, writable } from 'svelte/store';
 
 const home = writable('/');
 const activeHome = fromStore(home);
@@ -13,7 +13,8 @@ function syncLanguage() {
   t.init(language);
   home.set('/?lang=' + language);
   document.documentElement.lang = language;
-  document.title = document.querySelector('#' + language + ' h1').textContent;
+  const translations = get(t);
+  document.title = translations.footer.privacy + ' · ' + translations.hero.title;
 }
 syncLanguage();
 window.addEventListener('hashchange', syncLanguage);
