@@ -30,7 +30,7 @@ To get a local copy up and running, follow these simple steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/ChernegaSergiy/minute-of-silence-site.git
+   git clone https://github.com/khvylyna/minute-of-silence-site.git
    ```
 2. Install dependencies:
    ```bash
