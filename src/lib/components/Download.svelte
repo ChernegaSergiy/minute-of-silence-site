@@ -22,7 +22,7 @@
             <li><span>{$t.download.license}</span><span class="fact-list__value">{$t.about.factsLicense}</span></li>
             <li><span>{$t.download.language}</span><span class="fact-list__value">{$t.download.languages}</span></li>
           </ul>
-          <a href={$release?.htmlUrl ?? 'https://github.com/ChernegaSergiy/minute-of-silence/releases'} class="btn btn--primary mt-4 underline hover:underline-wavy" target="_blank">
+          <a href={$release?.htmlUrl ?? 'https://github.com/khvylyna/minute-of-silence/releases'} class="btn btn--primary mt-4 underline hover:underline-wavy" target="_blank">
             {$t.download.button}
           </a>
         </div>
