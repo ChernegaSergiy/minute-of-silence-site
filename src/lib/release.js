@@ -5,7 +5,7 @@ export const release = writable(null);
 export async function fetchRelease() {
   try {
     const res = await fetch(
-      'https://api.github.com/repos/ChernegaSergiy/minute-of-silence/releases/latest'
+      'https://api.github.com/repos/khvylyna/minute-of-silence/releases/latest'
     );
     const data = await res.json();
 
