@@ -2,7 +2,7 @@
 
 # Minute of Silence Site
 
-[![Deploy to GitHub Pages](https://github.com/ChernegaSergiy/minute-of-silence-site/actions/workflows/deploy.yml/badge.svg)](https://github.com/ChernegaSergiy/minute-of-silence-site/actions/workflows/deploy.yml)
+[![Deploy to GitHub Pages](https://github.com/khvylyna/minute-of-silence-site/actions/workflows/deploy.yml/badge.svg)](https://github.com/khvylyna/minute-of-silence-site/actions/workflows/deploy.yml)
 [![License: CSSM Unlimited License v2.0](https://img.shields.io/badge/License-CSSM%20Unlimited%20License%20v2.0-blue.svg?logo=opensourceinitiative)](LICENSE)
 
 A brutalist landing page for the Minute of Silence desktop app built with [Concrete CSS](https://github.com/medcore-ua/concrete-css) framework.
@@ -30,7 +30,7 @@ To get a local copy up and running, follow these simple steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/ChernegaSergiy/minute-of-silence-site.git
+   git clone https://github.com/khvylyna/minute-of-silence-site.git
    ```
 2. Install dependencies:
    ```bash
